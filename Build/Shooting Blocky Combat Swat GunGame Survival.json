@@ -1,0 +1,16 @@
+{
+"companyName": "Mentolatux",
+"productName": "Shooting Blocky Combat Swat GunGame Survival",
+"productVersion": "2",
+"dataUrl": "Shooting Blocky Combat Swat GunGame Survival.data.unityweb",
+"wasmCodeUrl": "Shooting Blocky Combat Swat GunGame Survival.wasm.code.unityweb",
+"wasmFrameworkUrl": "Shooting Blocky Combat Swat GunGame Survival.wasm.framework.unityweb",
+"graphicsAPI": ["WebGL 2.0","WebGL 1.0"],
+"webglContextAttributes": {"preserveDrawingBuffer": false},
+"splashScreenStyle": "Dark",
+"backgroundColor": "#231F20",
+"cacheControl": {"default": "must-revalidate"},
+"developmentBuild": false,
+"multithreading": false,
+"unityVersion": "2019.3.15f1"
+}
